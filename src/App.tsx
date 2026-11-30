@@ -1,7 +1,7 @@
 import { lazy, Suspense, useState } from 'react'
 import { classifyInvestorSegment } from './investorSegmentation'
 import { investmentCategories } from './investmentOptions'
-import InvestmentPerformance from './InvestmentPerformance'
+import InvestmentPerformance from './InvestmentPerformancePanel'
 import { calculateIllustrativePerformance } from './investmentPerformance'
 
 const PortfolioDonut = lazy(() => import('./PortfolioDonut'))
